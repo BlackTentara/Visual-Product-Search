@@ -1,0 +1,22 @@
+# FastAPI Backend
+fastapi>=0.104.1
+uvicorn>=0.24.0
+python-multipart>=0.0.6
+
+# Image Processing & ML
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.35.0
+Pillow>=10.0.0
+easyocr>=1.7.0
+opencv-python>=4.8.0
+
+# Web Scraping
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# Utilities
+numpy>=1.24.0
+scikit-learn>=1.3.0
+requests>=2.31.0
+aiohttp>=3.9.0

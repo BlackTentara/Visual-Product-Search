@@ -1,0 +1,749 @@
+word,type,source,timestamp
+Wilson,brand,initial,2025-01-11 00:00:00
+Nike,brand,initial,2025-01-11 00:00:00
+Adidas,brand,initial,2025-01-11 00:00:00
+Puma,brand,initial,2025-01-11 00:00:00
+Reebok,brand,initial,2025-01-11 00:00:00
+Under Armour,brand,initial,2025-01-11 00:00:00
+Spalding,brand,initial,2025-01-11 00:00:00
+Molten,brand,initial,2025-01-11 00:00:00
+Mikasa,brand,initial,2025-01-11 00:00:00
+Dunlop,brand,initial,2025-01-11 00:00:00
+Yonex,brand,initial,2025-01-11 00:00:00
+Asics,brand,initial,2025-01-11 00:00:00
+New Balance,brand,initial,2025-01-11 00:00:00
+Skechers,brand,initial,2025-01-11 00:00:00
+Fila,brand,initial,2025-01-11 00:00:00
+Kappa,brand,initial,2025-01-11 00:00:00
+Umbro,brand,initial,2025-01-11 00:00:00
+Diadora,brand,initial,2025-01-11 00:00:00
+Mizuno,brand,initial,2025-01-11 00:00:00
+Champion,brand,initial,2025-01-11 00:00:00
+Wardah,brand,initial,2025-01-11 00:00:00
+Emina,brand,initial,2025-01-11 00:00:00
+Azarine,brand,initial,2025-01-11 00:00:00
+Somethinc,brand,initial,2025-01-11 00:00:00
+Scarlett,brand,initial,2025-01-11 00:00:00
+Kahf,brand,initial,2025-01-11 00:00:00
+Skintific,brand,initial,2025-01-11 00:00:00
+Hanasui,brand,initial,2025-01-11 00:00:00
+Focallure,brand,initial,2025-01-11 00:00:00
+Madame Gie,brand,initial,2025-01-11 00:00:00
+Makeover,brand,initial,2025-01-11 00:00:00
+Rollover,brand,initial,2025-01-11 00:00:00
+Avoskin,brand,initial,2025-01-11 00:00:00
+Garnier,brand,initial,2025-01-11 00:00:00
+Loreal,brand,initial,2025-01-11 00:00:00
+Maybelline,brand,initial,2025-01-11 00:00:00
+Ponds,brand,initial,2025-01-11 00:00:00
+Nivea,brand,initial,2025-01-11 00:00:00
+Vaseline,brand,initial,2025-01-11 00:00:00
+Olay,brand,initial,2025-01-11 00:00:00
+Cetaphil,brand,initial,2025-01-11 00:00:00
+Dove,brand,initial,2025-01-11 00:00:00
+Neutrogena,brand,initial,2025-01-11 00:00:00
+Clean Clear,brand,initial,2025-01-11 00:00:00
+Biore,brand,initial,2025-01-11 00:00:00
+The Ordinary,brand,initial,2025-01-11 00:00:00
+Cerave,brand,initial,2025-01-11 00:00:00
+Innisfree,brand,initial,2025-01-11 00:00:00
+Laneige,brand,initial,2025-01-11 00:00:00
+Hada Labo,brand,initial,2025-01-11 00:00:00
+Indomie,brand,initial,2025-01-11 00:00:00
+Mie Sedaap,brand,initial,2025-01-11 00:00:00
+Supermi,brand,initial,2025-01-11 00:00:00
+Pop Mie,brand,initial,2025-01-11 00:00:00
+Lemonilo,brand,initial,2025-01-11 00:00:00
+Oreo,brand,initial,2025-01-11 00:00:00
+Biskuat,brand,initial,2025-01-11 00:00:00
+Roma,brand,initial,2025-01-11 00:00:00
+Khong Guan,brand,initial,2025-01-11 00:00:00
+Nissin,brand,initial,2025-01-11 00:00:00
+Chitato,brand,initial,2025-01-11 00:00:00
+Lays,brand,initial,2025-01-11 00:00:00
+Pringles,brand,initial,2025-01-11 00:00:00
+Cheetos,brand,initial,2025-01-11 00:00:00
+Doritos,brand,initial,2025-01-11 00:00:00
+Taro,brand,initial,2025-01-11 00:00:00
+Qtela,brand,initial,2025-01-11 00:00:00
+Coca Cola,brand,initial,2025-01-11 00:00:00
+Pepsi,brand,initial,2025-01-11 00:00:00
+Sprite,brand,initial,2025-01-11 00:00:00
+Fanta,brand,initial,2025-01-11 00:00:00
+Aqua,brand,initial,2025-01-11 00:00:00
+Le Minerale,brand,initial,2025-01-11 00:00:00
+Nestle,brand,initial,2025-01-11 00:00:00
+Cadbury,brand,initial,2025-01-11 00:00:00
+KitKat,brand,initial,2025-01-11 00:00:00
+Snickers,brand,initial,2025-01-11 00:00:00
+Toblerone,brand,initial,2025-01-11 00:00:00
+BOSS,brand,initial,2025-01-11 00:00:00
+Hugo Boss,brand,initial,2025-01-11 00:00:00
+Zara,brand,initial,2025-01-11 00:00:00
+H&M,brand,initial,2025-01-11 00:00:00
+Uniqlo,brand,initial,2025-01-11 00:00:00
+GAP,brand,initial,2025-01-11 00:00:00
+Levis,brand,initial,2025-01-11 00:00:00
+Converse,brand,initial,2025-01-11 00:00:00
+Vans,brand,initial,2025-01-11 00:00:00
+DC,brand,initial,2025-01-11 00:00:00
+Stussy,brand,initial,2025-01-11 00:00:00
+Carhartt,brand,initial,2025-01-11 00:00:00
+Dickies,brand,initial,2025-01-11 00:00:00
+Supreme,brand,initial,2025-01-11 00:00:00
+Bape,brand,initial,2025-01-11 00:00:00
+Off White,brand,initial,2025-01-11 00:00:00
+Balenciaga,brand,initial,2025-01-11 00:00:00
+Gucci,brand,initial,2025-01-11 00:00:00
+Prada,brand,initial,2025-01-11 00:00:00
+Samsung,brand,initial,2025-01-11 00:00:00
+Apple,brand,initial,2025-01-11 00:00:00
+iPhone,brand,initial,2025-01-11 00:00:00
+Sony,brand,initial,2025-01-11 00:00:00
+LG,brand,initial,2025-01-11 00:00:00
+Panasonic,brand,initial,2025-01-11 00:00:00
+Xiaomi,brand,initial,2025-01-11 00:00:00
+Oppo,brand,initial,2025-01-11 00:00:00
+Vivo,brand,initial,2025-01-11 00:00:00
+Realme,brand,initial,2025-01-11 00:00:00
+OnePlus,brand,initial,2025-01-11 00:00:00
+Huawei,brand,initial,2025-01-11 00:00:00
+Canon,brand,initial,2025-01-11 00:00:00
+Nikon,brand,initial,2025-01-11 00:00:00
+Fujifilm,brand,initial,2025-01-11 00:00:00
+GoPro,brand,initial,2025-01-11 00:00:00
+DJI,brand,initial,2025-01-11 00:00:00
+Logitech,brand,initial,2025-01-11 00:00:00
+Razer,brand,initial,2025-01-11 00:00:00
+SteelSeries,brand,initial,2025-01-11 00:00:00
+Corsair,brand,initial,2025-01-11 00:00:00
+HyperX,brand,initial,2025-01-11 00:00:00
+Ikea,brand,initial,2025-01-11 00:00:00
+Tupperware,brand,initial,2025-01-11 00:00:00
+Lock Lock,brand,initial,2025-01-11 00:00:00
+Oxone,brand,initial,2025-01-11 00:00:00
+Cosmos,brand,initial,2025-01-11 00:00:00
+Philips,brand,initial,2025-01-11 00:00:00
+Sharp,brand,initial,2025-01-11 00:00:00
+Maspion,brand,initial,2025-01-11 00:00:00
+Miyako,brand,initial,2025-01-11 00:00:00
+Sanken,brand,initial,2025-01-11 00:00:00
+Pampers,brand,initial,2025-01-11 00:00:00
+Merries,brand,initial,2025-01-11 00:00:00
+Sweety,brand,initial,2025-01-11 00:00:00
+Mamy Poko,brand,initial,2025-01-11 00:00:00
+Huggies,brand,initial,2025-01-11 00:00:00
+Lactogen,brand,initial,2025-01-11 00:00:00
+SGM,brand,initial,2025-01-11 00:00:00
+Bebelac,brand,initial,2025-01-11 00:00:00
+Enfagrow,brand,initial,2025-01-11 00:00:00
+Frisian Flag,brand,initial,2025-01-11 00:00:00
+sunscreen,category,initial,2025-01-11 00:00:00
+sun screen,category,initial,2025-01-11 00:00:00
+sun block,category,initial,2025-01-11 00:00:00
+sunblock,category,initial,2025-01-11 00:00:00
+UV protection,category,initial,2025-01-11 00:00:00
+moisturizer,category,initial,2025-01-11 00:00:00
+moisturiser,category,initial,2025-01-11 00:00:00
+lotion,category,initial,2025-01-11 00:00:00
+body lotion,category,initial,2025-01-11 00:00:00
+hand cream,category,initial,2025-01-11 00:00:00
+facial cleanser,category,initial,2025-01-11 00:00:00
+face wash,category,initial,2025-01-11 00:00:00
+cleansing foam,category,initial,2025-01-11 00:00:00
+facial wash,category,initial,2025-01-11 00:00:00
+toner,category,initial,2025-01-11 00:00:00
+face toner,category,initial,2025-01-11 00:00:00
+skin toner,category,initial,2025-01-11 00:00:00
+astringent,category,initial,2025-01-11 00:00:00
+serum,category,initial,2025-01-11 00:00:00
+face serum,category,initial,2025-01-11 00:00:00
+skin serum,category,initial,2025-01-11 00:00:00
+essence,category,initial,2025-01-11 00:00:00
+cream,category,initial,2025-01-11 00:00:00
+face cream,category,initial,2025-01-11 00:00:00
+night cream,category,initial,2025-01-11 00:00:00
+day cream,category,initial,2025-01-11 00:00:00
+shampoo,category,initial,2025-01-11 00:00:00
+hair shampoo,category,initial,2025-01-11 00:00:00
+anti-dandruff shampoo,category,initial,2025-01-11 00:00:00
+conditioner,category,initial,2025-01-11 00:00:00
+hair conditioner,category,initial,2025-01-11 00:00:00
+hair mask,category,initial,2025-01-11 00:00:00
+hair treatment,category,initial,2025-01-11 00:00:00
+hair oil,category,initial,2025-01-11 00:00:00
+hair serum,category,initial,2025-01-11 00:00:00
+hair vitamin,category,initial,2025-01-11 00:00:00
+lipstick,category,initial,2025-01-11 00:00:00
+lip gloss,category,initial,2025-01-11 00:00:00
+lip balm,category,initial,2025-01-11 00:00:00
+lip tint,category,initial,2025-01-11 00:00:00
+foundation,category,initial,2025-01-11 00:00:00
+liquid foundation,category,initial,2025-01-11 00:00:00
+powder foundation,category,initial,2025-01-11 00:00:00
+cushion,category,initial,2025-01-11 00:00:00
+mascara,category,initial,2025-01-11 00:00:00
+eyeliner,category,initial,2025-01-11 00:00:00
+eyeshadow,category,initial,2025-01-11 00:00:00
+eyebrow pencil,category,initial,2025-01-11 00:00:00
+blush,category,initial,2025-01-11 00:00:00
+blusher,category,initial,2025-01-11 00:00:00
+contour,category,initial,2025-01-11 00:00:00
+highlighter,category,initial,2025-01-11 00:00:00
+bronzer,category,initial,2025-01-11 00:00:00
+concealer,category,initial,2025-01-11 00:00:00
+primer,category,initial,2025-01-11 00:00:00
+setting spray,category,initial,2025-01-11 00:00:00
+makeup remover,category,initial,2025-01-11 00:00:00
+perfume,category,initial,2025-01-11 00:00:00
+fragrance,category,initial,2025-01-11 00:00:00
+cologne,category,initial,2025-01-11 00:00:00
+eau de toilette,category,initial,2025-01-11 00:00:00
+body mist,category,initial,2025-01-11 00:00:00
+deodorant,category,initial,2025-01-11 00:00:00
+antiperspirant,category,initial,2025-01-11 00:00:00
+body spray,category,initial,2025-01-11 00:00:00
+soap,category,initial,2025-01-11 00:00:00
+bar soap,category,initial,2025-01-11 00:00:00
+body wash,category,initial,2025-01-11 00:00:00
+shower gel,category,initial,2025-01-11 00:00:00
+hand soap,category,initial,2025-01-11 00:00:00
+toothpaste,category,initial,2025-01-11 00:00:00
+toothbrush,category,initial,2025-01-11 00:00:00
+mouthwash,category,initial,2025-01-11 00:00:00
+dental floss,category,initial,2025-01-11 00:00:00
+shaving cream,category,initial,2025-01-11 00:00:00
+razor,category,initial,2025-01-11 00:00:00
+aftershave,category,initial,2025-01-11 00:00:00
+nail polish,category,initial,2025-01-11 00:00:00
+nail remover,category,initial,2025-01-11 00:00:00
+nail care,category,initial,2025-01-11 00:00:00
+instant noodles,category,initial,2025-01-11 00:00:00
+instant noodle,category,initial,2025-01-11 00:00:00
+mie instant,category,initial,2025-01-11 00:00:00
+mie instan,category,initial,2025-01-11 00:00:00
+cup noodles,category,initial,2025-01-11 00:00:00
+noodles,category,initial,2025-01-11 00:00:00
+pasta,category,initial,2025-01-11 00:00:00
+spaghetti,category,initial,2025-01-11 00:00:00
+macaroni,category,initial,2025-01-11 00:00:00
+rice,category,initial,2025-01-11 00:00:00
+beras,category,initial,2025-01-11 00:00:00
+white rice,category,initial,2025-01-11 00:00:00
+brown rice,category,initial,2025-01-11 00:00:00
+jasmine rice,category,initial,2025-01-11 00:00:00
+chips,category,initial,2025-01-11 00:00:00
+potato chips,category,initial,2025-01-11 00:00:00
+keripik,category,initial,2025-01-11 00:00:00
+crisps,category,initial,2025-01-11 00:00:00
+tortilla chips,category,initial,2025-01-11 00:00:00
+cookies,category,initial,2025-01-11 00:00:00
+biscuits,category,initial,2025-01-11 00:00:00
+crackers,category,initial,2025-01-11 00:00:00
+wafer,category,initial,2025-01-11 00:00:00
+cream crackers,category,initial,2025-01-11 00:00:00
+chocolate,category,initial,2025-01-11 00:00:00
+chocolate bar,category,initial,2025-01-11 00:00:00
+dark chocolate,category,initial,2025-01-11 00:00:00
+milk chocolate,category,initial,2025-01-11 00:00:00
+candy,category,initial,2025-01-11 00:00:00
+sweets,category,initial,2025-01-11 00:00:00
+lollipop,category,initial,2025-01-11 00:00:00
+gummy,category,initial,2025-01-11 00:00:00
+hard candy,category,initial,2025-01-11 00:00:00
+snack,category,initial,2025-01-11 00:00:00
+snack bar,category,initial,2025-01-11 00:00:00
+granola bar,category,initial,2025-01-11 00:00:00
+protein bar,category,initial,2025-01-11 00:00:00
+coffee,category,initial,2025-01-11 00:00:00
+kopi,category,initial,2025-01-11 00:00:00
+instant coffee,category,initial,2025-01-11 00:00:00
+ground coffee,category,initial,2025-01-11 00:00:00
+coffee beans,category,initial,2025-01-11 00:00:00
+tea,category,initial,2025-01-11 00:00:00
+teh,category,initial,2025-01-11 00:00:00
+green tea,category,initial,2025-01-11 00:00:00
+black tea,category,initial,2025-01-11 00:00:00
+herbal tea,category,initial,2025-01-11 00:00:00
+tea bags,category,initial,2025-01-11 00:00:00
+milk,category,initial,2025-01-11 00:00:00
+susu,category,initial,2025-01-11 00:00:00
+fresh milk,category,initial,2025-01-11 00:00:00
+UHT milk,category,initial,2025-01-11 00:00:00
+condensed milk,category,initial,2025-01-11 00:00:00
+powdered milk,category,initial,2025-01-11 00:00:00
+yogurt,category,initial,2025-01-11 00:00:00
+yoghurt,category,initial,2025-01-11 00:00:00
+drinking yogurt,category,initial,2025-01-11 00:00:00
+greek yogurt,category,initial,2025-01-11 00:00:00
+juice,category,initial,2025-01-11 00:00:00
+fruit juice,category,initial,2025-01-11 00:00:00
+orange juice,category,initial,2025-01-11 00:00:00
+apple juice,category,initial,2025-01-11 00:00:00
+water,category,initial,2025-01-11 00:00:00
+mineral water,category,initial,2025-01-11 00:00:00
+drinking water,category,initial,2025-01-11 00:00:00
+sparkling water,category,initial,2025-01-11 00:00:00
+soft drink,category,initial,2025-01-11 00:00:00
+soda,category,initial,2025-01-11 00:00:00
+cola,category,initial,2025-01-11 00:00:00
+carbonated drink,category,initial,2025-01-11 00:00:00
+energy drink,category,initial,2025-01-11 00:00:00
+sports drink,category,initial,2025-01-11 00:00:00
+isotonic drink,category,initial,2025-01-11 00:00:00
+sauce,category,initial,2025-01-11 00:00:00
+ketchup,category,initial,2025-01-11 00:00:00
+tomato sauce,category,initial,2025-01-11 00:00:00
+chili sauce,category,initial,2025-01-11 00:00:00
+soy sauce,category,initial,2025-01-11 00:00:00
+seasoning,category,initial,2025-01-11 00:00:00
+bumbu,category,initial,2025-01-11 00:00:00
+spices,category,initial,2025-01-11 00:00:00
+pepper,category,initial,2025-01-11 00:00:00
+salt,category,initial,2025-01-11 00:00:00
+sugar,category,initial,2025-01-11 00:00:00
+oil,category,initial,2025-01-11 00:00:00
+cooking oil,category,initial,2025-01-11 00:00:00
+olive oil,category,initial,2025-01-11 00:00:00
+vegetable oil,category,initial,2025-01-11 00:00:00
+cereal,category,initial,2025-01-11 00:00:00
+breakfast cereal,category,initial,2025-01-11 00:00:00
+oatmeal,category,initial,2025-01-11 00:00:00
+granola,category,initial,2025-01-11 00:00:00
+canned food,category,initial,2025-01-11 00:00:00
+canned goods,category,initial,2025-01-11 00:00:00
+sardines,category,initial,2025-01-11 00:00:00
+tuna,category,initial,2025-01-11 00:00:00
+corned beef,category,initial,2025-01-11 00:00:00
+smartphone,category,initial,2025-01-11 00:00:00
+phone,category,initial,2025-01-11 00:00:00
+mobile phone,category,initial,2025-01-11 00:00:00
+handphone,category,initial,2025-01-11 00:00:00
+cellphone,category,initial,2025-01-11 00:00:00
+laptop,category,initial,2025-01-11 00:00:00
+notebook,category,initial,2025-01-11 00:00:00
+laptop computer,category,initial,2025-01-11 00:00:00
+netbook,category,initial,2025-01-11 00:00:00
+tablet,category,initial,2025-01-11 00:00:00
+tablet computer,category,initial,2025-01-11 00:00:00
+iPad,category,initial,2025-01-11 00:00:00
+android tablet,category,initial,2025-01-11 00:00:00
+smartwatch,category,initial,2025-01-11 00:00:00
+smart watch,category,initial,2025-01-11 00:00:00
+fitness watch,category,initial,2025-01-11 00:00:00
+fitness tracker,category,initial,2025-01-11 00:00:00
+earbuds,category,initial,2025-01-11 00:00:00
+wireless earbuds,category,initial,2025-01-11 00:00:00
+TWS,category,initial,2025-01-11 00:00:00
+true wireless,category,initial,2025-01-11 00:00:00
+headphone,category,initial,2025-01-11 00:00:00
+headphones,category,initial,2025-01-11 00:00:00
+headset,category,initial,2025-01-11 00:00:00
+gaming headset,category,initial,2025-01-11 00:00:00
+speaker,category,initial,2025-01-11 00:00:00
+bluetooth speaker,category,initial,2025-01-11 00:00:00
+wireless speaker,category,initial,2025-01-11 00:00:00
+portable speaker,category,initial,2025-01-11 00:00:00
+powerbank,category,initial,2025-01-11 00:00:00
+power bank,category,initial,2025-01-11 00:00:00
+portable charger,category,initial,2025-01-11 00:00:00
+external battery,category,initial,2025-01-11 00:00:00
+charger,category,initial,2025-01-11 00:00:00
+phone charger,category,initial,2025-01-11 00:00:00
+fast charger,category,initial,2025-01-11 00:00:00
+USB charger,category,initial,2025-01-11 00:00:00
+cable,category,initial,2025-01-11 00:00:00
+USB cable,category,initial,2025-01-11 00:00:00
+charging cable,category,initial,2025-01-11 00:00:00
+data cable,category,initial,2025-01-11 00:00:00
+phone case,category,initial,2025-01-11 00:00:00
+case,category,initial,2025-01-11 00:00:00
+phone cover,category,initial,2025-01-11 00:00:00
+protective case,category,initial,2025-01-11 00:00:00
+screen protector,category,initial,2025-01-11 00:00:00
+tempered glass,category,initial,2025-01-11 00:00:00
+screen guard,category,initial,2025-01-11 00:00:00
+mouse,category,initial,2025-01-11 00:00:00
+gaming mouse,category,initial,2025-01-11 00:00:00
+wireless mouse,category,initial,2025-01-11 00:00:00
+computer mouse,category,initial,2025-01-11 00:00:00
+keyboard,category,initial,2025-01-11 00:00:00
+mechanical keyboard,category,initial,2025-01-11 00:00:00
+gaming keyboard,category,initial,2025-01-11 00:00:00
+wireless keyboard,category,initial,2025-01-11 00:00:00
+monitor,category,initial,2025-01-11 00:00:00
+computer monitor,category,initial,2025-01-11 00:00:00
+LCD monitor,category,initial,2025-01-11 00:00:00
+LED monitor,category,initial,2025-01-11 00:00:00
+webcam,category,initial,2025-01-11 00:00:00
+web camera,category,initial,2025-01-11 00:00:00
+camera,category,initial,2025-01-11 00:00:00
+router,category,initial,2025-01-11 00:00:00
+wifi router,category,initial,2025-01-11 00:00:00
+wireless router,category,initial,2025-01-11 00:00:00
+modem,category,initial,2025-01-11 00:00:00
+hard drive,category,initial,2025-01-11 00:00:00
+external hard drive,category,initial,2025-01-11 00:00:00
+HDD,category,initial,2025-01-11 00:00:00
+SSD,category,initial,2025-01-11 00:00:00
+flash drive,category,initial,2025-01-11 00:00:00
+USB drive,category,initial,2025-01-11 00:00:00
+thumb drive,category,initial,2025-01-11 00:00:00
+pendrive,category,initial,2025-01-11 00:00:00
+memory card,category,initial,2025-01-11 00:00:00
+SD card,category,initial,2025-01-11 00:00:00
+micro SD,category,initial,2025-01-11 00:00:00
+TF card,category,initial,2025-01-11 00:00:00
+shirt,category,initial,2025-01-11 00:00:00
+t-shirt,category,initial,2025-01-11 00:00:00
+tshirt,category,initial,2025-01-11 00:00:00
+kaos,category,initial,2025-01-11 00:00:00
+polo shirt,category,initial,2025-01-11 00:00:00
+blouse,category,initial,2025-01-11 00:00:00
+top,category,initial,2025-01-11 00:00:00
+tank top,category,initial,2025-01-11 00:00:00
+camisole,category,initial,2025-01-11 00:00:00
+dress,category,initial,2025-01-11 00:00:00
+maxi dress,category,initial,2025-01-11 00:00:00
+mini dress,category,initial,2025-01-11 00:00:00
+midi dress,category,initial,2025-01-11 00:00:00
+pants,category,initial,2025-01-11 00:00:00
+trousers,category,initial,2025-01-11 00:00:00
+celana,category,initial,2025-01-11 00:00:00
+long pants,category,initial,2025-01-11 00:00:00
+jeans,category,initial,2025-01-11 00:00:00
+denim,category,initial,2025-01-11 00:00:00
+skinny jeans,category,initial,2025-01-11 00:00:00
+slim fit jeans,category,initial,2025-01-11 00:00:00
+shorts,category,initial,2025-01-11 00:00:00
+short pants,category,initial,2025-01-11 00:00:00
+celana pendek,category,initial,2025-01-11 00:00:00
+skirt,category,initial,2025-01-11 00:00:00
+mini skirt,category,initial,2025-01-11 00:00:00
+long skirt,category,initial,2025-01-11 00:00:00
+rok,category,initial,2025-01-11 00:00:00
+jacket,category,initial,2025-01-11 00:00:00
+jaket,category,initial,2025-01-11 00:00:00
+bomber jacket,category,initial,2025-01-11 00:00:00
+denim jacket,category,initial,2025-01-11 00:00:00
+hoodie,category,initial,2025-01-11 00:00:00
+hooded jacket,category,initial,2025-01-11 00:00:00
+sweatshirt,category,initial,2025-01-11 00:00:00
+sweater,category,initial,2025-01-11 00:00:00
+cardigan,category,initial,2025-01-11 00:00:00
+knit wear,category,initial,2025-01-11 00:00:00
+shoes,category,initial,2025-01-11 00:00:00
+sepatu,category,initial,2025-01-11 00:00:00
+footwear,category,initial,2025-01-11 00:00:00
+sneakers,category,initial,2025-01-11 00:00:00
+running shoes,category,initial,2025-01-11 00:00:00
+sports shoes,category,initial,2025-01-11 00:00:00
+casual shoes,category,initial,2025-01-11 00:00:00
+sandals,category,initial,2025-01-11 00:00:00
+flip flops,category,initial,2025-01-11 00:00:00
+slippers,category,initial,2025-01-11 00:00:00
+sendal,category,initial,2025-01-11 00:00:00
+boots,category,initial,2025-01-11 00:00:00
+ankle boots,category,initial,2025-01-11 00:00:00
+high boots,category,initial,2025-01-11 00:00:00
+heels,category,initial,2025-01-11 00:00:00
+high heels,category,initial,2025-01-11 00:00:00
+stiletto,category,initial,2025-01-11 00:00:00
+wedges,category,initial,2025-01-11 00:00:00
+bag,category,initial,2025-01-11 00:00:00
+tas,category,initial,2025-01-11 00:00:00
+handbag,category,initial,2025-01-11 00:00:00
+shoulder bag,category,initial,2025-01-11 00:00:00
+backpack,category,initial,2025-01-11 00:00:00
+ransel,category,initial,2025-01-11 00:00:00
+school bag,category,initial,2025-01-11 00:00:00
+travel backpack,category,initial,2025-01-11 00:00:00
+wallet,category,initial,2025-01-11 00:00:00
+dompet,category,initial,2025-01-11 00:00:00
+purse,category,initial,2025-01-11 00:00:00
+card holder,category,initial,2025-01-11 00:00:00
+belt,category,initial,2025-01-11 00:00:00
+ikat pinggang,category,initial,2025-01-11 00:00:00
+leather belt,category,initial,2025-01-11 00:00:00
+hat,category,initial,2025-01-11 00:00:00
+cap,category,initial,2025-01-11 00:00:00
+topi,category,initial,2025-01-11 00:00:00
+beanie,category,initial,2025-01-11 00:00:00
+baseball cap,category,initial,2025-01-11 00:00:00
+sunglasses,category,initial,2025-01-11 00:00:00
+kacamata,category,initial,2025-01-11 00:00:00
+glasses,category,initial,2025-01-11 00:00:00
+eyewear,category,initial,2025-01-11 00:00:00
+watch,category,initial,2025-01-11 00:00:00
+wristwatch,category,initial,2025-01-11 00:00:00
+jam tangan,category,initial,2025-01-11 00:00:00
+digital watch,category,initial,2025-01-11 00:00:00
+detergent,category,initial,2025-01-11 00:00:00
+laundry detergent,category,initial,2025-01-11 00:00:00
+washing powder,category,initial,2025-01-11 00:00:00
+liquid detergent,category,initial,2025-01-11 00:00:00
+fabric softener,category,initial,2025-01-11 00:00:00
+pelembut pakaian,category,initial,2025-01-11 00:00:00
+downy,category,initial,2025-01-11 00:00:00
+dish soap,category,initial,2025-01-11 00:00:00
+dishwashing liquid,category,initial,2025-01-11 00:00:00
+sabun cuci piring,category,initial,2025-01-11 00:00:00
+cleaning spray,category,initial,2025-01-11 00:00:00
+disinfectant,category,initial,2025-01-11 00:00:00
+floor cleaner,category,initial,2025-01-11 00:00:00
+glass cleaner,category,initial,2025-01-11 00:00:00
+air freshener,category,initial,2025-01-11 00:00:00
+room spray,category,initial,2025-01-11 00:00:00
+pengharum ruangan,category,initial,2025-01-11 00:00:00
+tissue,category,initial,2025-01-11 00:00:00
+facial tissue,category,initial,2025-01-11 00:00:00
+toilet paper,category,initial,2025-01-11 00:00:00
+paper towel,category,initial,2025-01-11 00:00:00
+pan,category,initial,2025-01-11 00:00:00
+frying pan,category,initial,2025-01-11 00:00:00
+wajan,category,initial,2025-01-11 00:00:00
+cooking pan,category,initial,2025-01-11 00:00:00
+non-stick pan,category,initial,2025-01-11 00:00:00
+pot,category,initial,2025-01-11 00:00:00
+cooking pot,category,initial,2025-01-11 00:00:00
+panci,category,initial,2025-01-11 00:00:00
+pressure cooker,category,initial,2025-01-11 00:00:00
+spatula,category,initial,2025-01-11 00:00:00
+turner,category,initial,2025-01-11 00:00:00
+cooking utensil,category,initial,2025-01-11 00:00:00
+knife,category,initial,2025-01-11 00:00:00
+kitchen knife,category,initial,2025-01-11 00:00:00
+chef knife,category,initial,2025-01-11 00:00:00
+knife set,category,initial,2025-01-11 00:00:00
+cutting board,category,initial,2025-01-11 00:00:00
+chopping board,category,initial,2025-01-11 00:00:00
+talenan,category,initial,2025-01-11 00:00:00
+plate,category,initial,2025-01-11 00:00:00
+dinner plate,category,initial,2025-01-11 00:00:00
+piring,category,initial,2025-01-11 00:00:00
+dish,category,initial,2025-01-11 00:00:00
+bowl,category,initial,2025-01-11 00:00:00
+mangkuk,category,initial,2025-01-11 00:00:00
+soup bowl,category,initial,2025-01-11 00:00:00
+salad bowl,category,initial,2025-01-11 00:00:00
+glass,category,initial,2025-01-11 00:00:00
+drinking glass,category,initial,2025-01-11 00:00:00
+gelas,category,initial,2025-01-11 00:00:00
+tumbler,category,initial,2025-01-11 00:00:00
+mug,category,initial,2025-01-11 00:00:00
+coffee mug,category,initial,2025-01-11 00:00:00
+tea mug,category,initial,2025-01-11 00:00:00
+cangkir,category,initial,2025-01-11 00:00:00
+spoon,category,initial,2025-01-11 00:00:00
+sendok,category,initial,2025-01-11 00:00:00
+tablespoon,category,initial,2025-01-11 00:00:00
+teaspoon,category,initial,2025-01-11 00:00:00
+fork,category,initial,2025-01-11 00:00:00
+garpu,category,initial,2025-01-11 00:00:00
+dinner fork,category,initial,2025-01-11 00:00:00
+bottle,category,initial,2025-01-11 00:00:00
+water bottle,category,initial,2025-01-11 00:00:00
+botol,category,initial,2025-01-11 00:00:00
+drinking bottle,category,initial,2025-01-11 00:00:00
+thermos,category,initial,2025-01-11 00:00:00
+vacuum flask,category,initial,2025-01-11 00:00:00
+insulated bottle,category,initial,2025-01-11 00:00:00
+container,category,initial,2025-01-11 00:00:00
+food container,category,initial,2025-01-11 00:00:00
+storage box,category,initial,2025-01-11 00:00:00
+tupperware,category,initial,2025-01-11 00:00:00
+pillow,category,initial,2025-01-11 00:00:00
+bantal,category,initial,2025-01-11 00:00:00
+bed pillow,category,initial,2025-01-11 00:00:00
+throw pillow,category,initial,2025-01-11 00:00:00
+blanket,category,initial,2025-01-11 00:00:00
+selimut,category,initial,2025-01-11 00:00:00
+bed cover,category,initial,2025-01-11 00:00:00
+comforter,category,initial,2025-01-11 00:00:00
+towel,category,initial,2025-01-11 00:00:00
+handuk,category,initial,2025-01-11 00:00:00
+bath towel,category,initial,2025-01-11 00:00:00
+face towel,category,initial,2025-01-11 00:00:00
+curtain,category,initial,2025-01-11 00:00:00
+gorden,category,initial,2025-01-11 00:00:00
+window curtain,category,initial,2025-01-11 00:00:00
+vitamin,category,initial,2025-01-11 00:00:00
+multivitamin,category,initial,2025-01-11 00:00:00
+supplement,category,initial,2025-01-11 00:00:00
+health supplement,category,initial,2025-01-11 00:00:00
+vitamin C,category,initial,2025-01-11 00:00:00
+vitamin D,category,initial,2025-01-11 00:00:00
+vitamin E,category,initial,2025-01-11 00:00:00
+vitamin B,category,initial,2025-01-11 00:00:00
+medicine,category,initial,2025-01-11 00:00:00
+obat,category,initial,2025-01-11 00:00:00
+tablet,category,initial,2025-01-11 00:00:00
+capsule,category,initial,2025-01-11 00:00:00
+painkiller,category,initial,2025-01-11 00:00:00
+pain relief,category,initial,2025-01-11 00:00:00
+analgesic,category,initial,2025-01-11 00:00:00
+aspirin,category,initial,2025-01-11 00:00:00
+cough syrup,category,initial,2025-01-11 00:00:00
+obat batuk,category,initial,2025-01-11 00:00:00
+cold medicine,category,initial,2025-01-11 00:00:00
+fever reducer,category,initial,2025-01-11 00:00:00
+obat demam,category,initial,2025-01-11 00:00:00
+paracetamol,category,initial,2025-01-11 00:00:00
+antacid,category,initial,2025-01-11 00:00:00
+stomach medicine,category,initial,2025-01-11 00:00:00
+obat maag,category,initial,2025-01-11 00:00:00
+ointment,category,initial,2025-01-11 00:00:00
+salep,category,initial,2025-01-11 00:00:00
+topical medicine,category,initial,2025-01-11 00:00:00
+bandage,category,initial,2025-01-11 00:00:00
+plaster,category,initial,2025-01-11 00:00:00
+band-aid,category,initial,2025-01-11 00:00:00
+perban,category,initial,2025-01-11 00:00:00
+thermometer,category,initial,2025-01-11 00:00:00
+digital thermometer,category,initial,2025-01-11 00:00:00
+termometer,category,initial,2025-01-11 00:00:00
+blood pressure monitor,category,initial,2025-01-11 00:00:00
+tensimeter,category,initial,2025-01-11 00:00:00
+mask,category,initial,2025-01-11 00:00:00
+face mask,category,initial,2025-01-11 00:00:00
+surgical mask,category,initial,2025-01-11 00:00:00
+masker,category,initial,2025-01-11 00:00:00
+hand sanitizer,category,initial,2025-01-11 00:00:00
+sanitizer,category,initial,2025-01-11 00:00:00
+alcohol gel,category,initial,2025-01-11 00:00:00
+diaper,category,initial,2025-01-11 00:00:00
+diapers,category,initial,2025-01-11 00:00:00
+pampers,category,initial,2025-01-11 00:00:00
+popok,category,initial,2025-01-11 00:00:00
+baby wipes,category,initial,2025-01-11 00:00:00
+wet wipes,category,initial,2025-01-11 00:00:00
+tissue basah,category,initial,2025-01-11 00:00:00
+baby oil,category,initial,2025-01-11 00:00:00
+baby lotion,category,initial,2025-01-11 00:00:00
+baby powder,category,initial,2025-01-11 00:00:00
+baby shampoo,category,initial,2025-01-11 00:00:00
+baby soap,category,initial,2025-01-11 00:00:00
+baby bath,category,initial,2025-01-11 00:00:00
+baby food,category,initial,2025-01-11 00:00:00
+baby formula,category,initial,2025-01-11 00:00:00
+susu formula,category,initial,2025-01-11 00:00:00
+baby bottle,category,initial,2025-01-11 00:00:00
+botol susu,category,initial,2025-01-11 00:00:00
+feeding bottle,category,initial,2025-01-11 00:00:00
+pacifier,category,initial,2025-01-11 00:00:00
+dot,category,initial,2025-01-11 00:00:00
+soother,category,initial,2025-01-11 00:00:00
+dummy,category,initial,2025-01-11 00:00:00
+toy,category,initial,2025-01-11 00:00:00
+mainan,category,initial,2025-01-11 00:00:00
+kids toy,category,initial,2025-01-11 00:00:00
+children toy,category,initial,2025-01-11 00:00:00
+doll,category,initial,2025-01-11 00:00:00
+boneka,category,initial,2025-01-11 00:00:00
+barbie,category,initial,2025-01-11 00:00:00
+stuffed animal,category,initial,2025-01-11 00:00:00
+car toy,category,initial,2025-01-11 00:00:00
+toy car,category,initial,2025-01-11 00:00:00
+mobil mainan,category,initial,2025-01-11 00:00:00
+puzzle,category,initial,2025-01-11 00:00:00
+jigsaw puzzle,category,initial,2025-01-11 00:00:00
+educational toy,category,initial,2025-01-11 00:00:00
+pen,category,initial,2025-01-11 00:00:00
+ballpoint,category,initial,2025-01-11 00:00:00
+pulpen,category,initial,2025-01-11 00:00:00
+writing pen,category,initial,2025-01-11 00:00:00
+pencil,category,initial,2025-01-11 00:00:00
+pensil,category,initial,2025-01-11 00:00:00
+mechanical pencil,category,initial,2025-01-11 00:00:00
+lead pencil,category,initial,2025-01-11 00:00:00
+eraser,category,initial,2025-01-11 00:00:00
+penghapus,category,initial,2025-01-11 00:00:00
+rubber,category,initial,2025-01-11 00:00:00
+ruler,category,initial,2025-01-11 00:00:00
+penggaris,category,initial,2025-01-11 00:00:00
+measuring ruler,category,initial,2025-01-11 00:00:00
+buku tulis,category,initial,2025-01-11 00:00:00
+exercise book,category,initial,2025-01-11 00:00:00
+note book,category,initial,2025-01-11 00:00:00
+book,category,initial,2025-01-11 00:00:00
+buku,category,initial,2025-01-11 00:00:00
+textbook,category,initial,2025-01-11 00:00:00
+workbook,category,initial,2025-01-11 00:00:00
+marker,category,initial,2025-01-11 00:00:00
+permanent marker,category,initial,2025-01-11 00:00:00
+whiteboard marker,category,initial,2025-01-11 00:00:00
+spidol,category,initial,2025-01-11 00:00:00
+stabilo,category,initial,2025-01-11 00:00:00
+fluorescent marker,category,initial,2025-01-11 00:00:00
+scissors,category,initial,2025-01-11 00:00:00
+gunting,category,initial,2025-01-11 00:00:00
+craft scissors,category,initial,2025-01-11 00:00:00
+glue,category,initial,2025-01-11 00:00:00
+lem,category,initial,2025-01-11 00:00:00
+glue stick,category,initial,2025-01-11 00:00:00
+liquid glue,category,initial,2025-01-11 00:00:00
+tape,category,initial,2025-01-11 00:00:00
+scotch tape,category,initial,2025-01-11 00:00:00
+selotip,category,initial,2025-01-11 00:00:00
+adhesive tape,category,initial,2025-01-11 00:00:00
+stapler,category,initial,2025-01-11 00:00:00
+staples,category,initial,2025-01-11 00:00:00
+staples remover,category,initial,2025-01-11 00:00:00
+calculator,category,initial,2025-01-11 00:00:00
+kalkulator,category,initial,2025-01-11 00:00:00
+scientific calculator,category,initial,2025-01-11 00:00:00
+folder,category,initial,2025-01-11 00:00:00
+file folder,category,initial,2025-01-11 00:00:00
+map,category,initial,2025-01-11 00:00:00
+document holder,category,initial,2025-01-11 00:00:00
+paper,category,initial,2025-01-11 00:00:00
+kertas,category,initial,2025-01-11 00:00:00
+printing paper,category,initial,2025-01-11 00:00:00
+A4 paper,category,initial,2025-01-11 00:00:00
+car air freshener,category,initial,2025-01-11 00:00:00
+pengharum mobil,category,initial,2025-01-11 00:00:00
+car fragrance,category,initial,2025-01-11 00:00:00
+car shampoo,category,initial,2025-01-11 00:00:00
+car wash soap,category,initial,2025-01-11 00:00:00
+car cleaner,category,initial,2025-01-11 00:00:00
+car wax,category,initial,2025-01-11 00:00:00
+car polish,category,initial,2025-01-11 00:00:00
+car care,category,initial,2025-01-11 00:00:00
+engine oil,category,initial,2025-01-11 00:00:00
+motor oil,category,initial,2025-01-11 00:00:00
+oli mesin,category,initial,2025-01-11 00:00:00
+tire,category,initial,2025-01-11 00:00:00
+ban,category,initial,2025-01-11 00:00:00
+car tire,category,initial,2025-01-11 00:00:00
+vehicle tire,category,initial,2025-01-11 00:00:00
+car mat,category,initial,2025-01-11 00:00:00
+floor mat,category,initial,2025-01-11 00:00:00
+karpet mobil,category,initial,2025-01-11 00:00:00
+seat cover,category,initial,2025-01-11 00:00:00
+sarung jok,category,initial,2025-01-11 00:00:00
+car seat cover,category,initial,2025-01-11 00:00:00
+dog food,category,initial,2025-01-11 00:00:00
+makanan anjing,category,initial,2025-01-11 00:00:00
+pet food,category,initial,2025-01-11 00:00:00
+cat food,category,initial,2025-01-11 00:00:00
+makanan kucing,category,initial,2025-01-11 00:00:00
+cat kibble,category,initial,2025-01-11 00:00:00
+pet shampoo,category,initial,2025-01-11 00:00:00
+dog shampoo,category,initial,2025-01-11 00:00:00
+cat shampoo,category,initial,2025-01-11 00:00:00
+pet toy,category,initial,2025-01-11 00:00:00
+dog toy,category,initial,2025-01-11 00:00:00
+cat toy,category,initial,2025-01-11 00:00:00
+pet collar,category,initial,2025-01-11 00:00:00
+dog collar,category,initial,2025-01-11 00:00:00
+cat collar,category,initial,2025-01-11 00:00:00
+pet bowl,category,initial,2025-01-11 00:00:00
+food bowl,category,initial,2025-01-11 00:00:00
+water bowl,category,initial,2025-01-11 00:00:00
+litter,category,initial,2025-01-11 00:00:00
+cat litter,category,initial,2025-01-11 00:00:00
+pasir kucing,category,initial,2025-01-11 00:00:00
+Starbucks,brand,google_accepted,2025-12-11 13:39:43
+CORKCICLE,brand,google_accepted,2025-12-11 14:23:18
+azarıne,brand,spell_correction,2025-12-11 22:37:53
+ANESSA,brand,spell_correction,2025-12-12 08:57:33
